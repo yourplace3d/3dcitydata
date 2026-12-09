@@ -1,7 +1,7 @@
 # Your Place · Data
 
 **Open data about your city on a 3D model**: how steep its streets are, how busy, how its trams and buses
-run, what homes cost and what people earn. Search any place, pick a layer. Free, no account, works on
+run, what homes cost, what people earn and how many live there. Search any place, pick a layer. Free, no account, works on
 your phone.
 
 **Open it:** https://yourplace3d.github.io/3dcitydata/
@@ -13,6 +13,9 @@ your phone.
   (GTFS) has them; find it in the panel or load the file.
 - **Homes and Income:** the buildings coloured by rents, home values or incomes per area, from open data
   (Germany's census, CBS for the Netherlands, the US census via Census Reporter) or a file of your own.
+- **People:** the buildings coloured by how many people live in their 100 m square: the JRC's estimate
+  (GHS-POP) anywhere in one tap, counted by the census in the Netherlands (CBS, one tap) and Germany
+  (Zensus 2022, a file you load).
 - **Your route:** a GPX or TCX file of a run, ride or race over any layer, with its climbs, height profile
   and replay.
 
@@ -25,4 +28,5 @@ Map data © OpenStreetMap contributors (ODbL), © OpenMapTiles, OpenFreeMap; ter
 Terrain Tiles; traffic counts: Freie und Hansestadt Hamburg, Behörde für Verkehr und
 Mobilitätswende (dl-de/by-2-0); timetable example: Freiburger Verkehrs AG (dl-de/by-2-0); rents:
 Zensus 2022 (dl-de/by-2-0); home values and incomes: CBS (CC BY 4.0), U.S. Census Bureau via Census
-Reporter.
+Reporter; people: GHS-POP R2023A, European Commission, Joint Research Centre (CC BY 4.0), CBS 100 m
+squares via PDOK (CC BY 4.0), Zensus 2022 (dl-de/by-2-0).
