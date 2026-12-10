@@ -1,7 +1,7 @@
 # Your Place · Data
 
 **Open data about your city on a 3D model**: how steep its streets are, how busy, how its trams and buses
-run, what homes cost, what people earn and how many live there. Search any place, pick a layer. Free, no account, works on
+run, what homes cost, what people earn, how many live there, how loud it is and how clean the air. Search any place, pick a layer. Free, no account, works on
 your phone.
 
 **Open it:** https://yourplace3d.github.io/3dcitydata/
@@ -16,6 +16,10 @@ your phone.
 - **People:** the buildings coloured by how many people live in their 100 m square: the JRC's estimate
   (GHS-POP) anywhere in one tap, counted by the census in the Netherlands (CBS, one tap) and Germany
   (Zensus 2022, a file you load).
+- **Noise (Hamburg, Berlin):** road traffic noise from the cities' 2022 noise maps, in five purples from
+  55 to 75+ dB, with the share of the square at each level and the level at the pin.
+- **Air:** fine dust (PM2.5) right now from Sensor.Community's citizen sensors, anywhere people run them;
+  in Berlin also NO₂ per street, the city's model for 2020 and 2025, against the EU limit.
 - **Your route:** a GPX or TCX file of a run, ride or race over any layer, with its climbs, height profile
   and replay.
 
@@ -29,4 +33,7 @@ Terrain Tiles; traffic counts: Freie und Hansestadt Hamburg, Behörde für Verke
 Mobilitätswende (dl-de/by-2-0); timetable example: Freiburger Verkehrs AG (dl-de/by-2-0); rents:
 Zensus 2022 (dl-de/by-2-0); home values and incomes: CBS (CC BY 4.0), U.S. Census Bureau via Census
 Reporter; people: GHS-POP R2023A, European Commission, Joint Research Centre (CC BY 4.0), CBS 100 m
-squares via PDOK (CC BY 4.0), Zensus 2022 (dl-de/by-2-0).
+squares via PDOK (CC BY 4.0), Zensus 2022 (dl-de/by-2-0); noise in Hamburg: Freie und Hansestadt
+Hamburg, Behörde für Umwelt, Klima, Energie und Agrarwirtschaft (dl-de/zero-2-0); noise and NO₂ in
+Berlin: Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt Berlin, Umweltatlas
+(dl-de/zero-2-0); fine dust: Sensor.Community (ODbL 1.0).
