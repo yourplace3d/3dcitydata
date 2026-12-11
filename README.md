@@ -16,14 +16,17 @@ your phone.
 - **People:** the buildings coloured by how many people live in their 100 m square: the JRC's estimate
   (GHS-POP) anywhere in one tap, counted by the census in the Netherlands (CBS, one tap) and Germany
   (Zensus 2022, a file you load).
-- **Noise (Hamburg, Berlin):** road traffic noise from the cities' 2022 noise maps, in five purples from
-  55 to 75+ dB, with the share of the square at each level and the level at the pin.
+- **Noise:** road traffic noise in five purples from 55 to 75+ dB, with the share of the square at each
+  level and the level at the pin: Hamburg's and Berlin's 2022 maps by themselves, anywhere else your
+  city's noise map as a file (Shapefile, GeoJSON or CSV).
 - **Air:** fine dust (PM2.5) right now from Sensor.Community's citizen sensors, anywhere people run them;
-  in Berlin also NO₂ per street, the city's model for 2020 and 2025, against the EU limit.
+  in Berlin also NO₂ per street, the city's model for 2020 and 2025, against the EU limit. Anywhere, a
+  file of readings: an archive's fine dust, or NO₂ per street or at measuring points.
 - **Your route:** a GPX or TCX file of a run, ride or race over any layer, with its climbs, height profile
   and replay.
 
-Files you load are read in your browser and never uploaded.
+Where a layer knows no data for the place, its panel says where such files come from; other cities'
+data is offered only as "Try it elsewhere". Files you load are read in your browser and never uploaded.
 
 Built files only. The source is in [yourplace3d/3d-city](https://github.com/yourplace3d/3d-city/tree/v2)
 (branch `v2`), under the MIT licence.
