@@ -1,0 +1,63 @@
+MORNING RUSH  /  DAYLIGHT EDITION  ·  FOUR CITIES AT 60×
+Your Place · Data   |   Timetable simulation   |   40 seconds, silent
+
+Each chapter covers 08:00–08:10 local time on a Monday. The dates follow the
+available service calendars. Each second represents one minute. Timetables
+describe scheduled service. Actual departures, delays, traffic and ridership
+are unknown. The four map areas differ in scale.
+
+00:00   New York, USA   /   Midtown Manhattan
+7 Dec 2026   ·   40.7537, -73.9880   ·   3 km square
+53 subway trains at 08:00. Data from MTA New York City Transit.
+https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip
+https://www.mta.info/developers
+
+00:10   Freiburg im Breisgau, Germany
+7 Dec 2026   ·   47.99555, 7.85065   ·   1.8 km square
+18 trams and buses at 08:00. Source Freiburger Verkehrs AG (VAG).
+https://www.vag-freiburg.de/
+https://yourplace3d.github.io/3dcitydata/timetables/freiburg-2026.zip
+Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0).
+https://www.govdata.de/dl-de/by-2-0
+The app's extract retains the tables and fields it needs and rounds
+coordinates to six decimal places.
+
+00:20   Portland, Oregon, USA
+7 Dec 2026   ·   45.5190, -122.6750   ·   2.4 km square
+33 vehicles at 08:00. Data from TriMet. The light rail key includes streetcars.
+https://developer.trimet.org/schedule/gtfs.zip
+https://developer.trimet.org/
+
+00:30   Helsinki, Finland
+21 Dec 2026   ·   60.1710, 24.9410   ·   2.4 km square
+85 vehicles at 08:00. Source Helsinki Region Transport (HSL / HRT).
+https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip
+https://www.hsl.fi/en/hsl/open-data
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+The feed was filtered by area and day and rendered as timed vehicle paths.
+
+METHOD
+The app read each GTFS ZIP locally through Add data. It matched service
+calendars, trip shapes, stops and scheduled arrival and departure times.
+Positions between stops are estimates. One vehicle symbol represents one
+active scheduled run. The counter covers the full selected square, including
+its edges outside the camera crop. The key lists the day's service modes.
+
+The 3D city and projected vehicle coordinates came from Your Place · Data.
+The renderer sampled the app's vehicle meshes every 2.5 seconds of simulated
+time. A separate code-based rendering pass drew those positions over the
+daylight city with colour-coded vehicles, clocks and labels. Vehicle sizes, carriage divisions, colours and shadows are illustrative.
+Underground trains are shown through the surface for visibility. AI assisted
+with code and production. No generative imagery or invented trips were used.
+https://github.com/yourplace3d/3d-city
+
+MAP AND TERRAIN
+© OpenStreetMap contributors (ODbL)   https://www.openstreetmap.org/copyright
+© OpenMapTiles via OpenFreeMap   https://openmaptiles.org/   https://openfreemap.org/
+Mapzen, AWS Terrain Tiles   https://registry.opendata.aws/terrain-tiles/
+
+Feed URLs may be updated by operators. SHA-256 of the archives used
+New York   acb122715bd90aeacf61f4559722ccf0b7de9c63317200a6dd7480246488f1e6
+Freiburg   27942e191faca847a7d05b9b4c1618fe1a719a69ba3449457129981b9b0c2014
+Portland   9d1a282671bda0d7f5c33ffb471fe2f945f4a1ebbf820bcc7f1c83bbaaa812a4
+Helsinki   451d9c7c172cbe544191b55e1fecb1ae29bacdd6394cae5373cef4feeadbe18f
