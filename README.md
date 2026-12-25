@@ -1,7 +1,7 @@
 # Your Place · Data
 
 **Open data about your city on a 3D model**: how steep its streets are, how busy, how its trams and buses
-run, what homes cost, what people earn, how many live there, how loud it is and how clean the air. Search any place, pick a layer. Free, no account, works on
+run, what homes cost, what people earn, how many live there, how loud it is, how clean the air and which planes fly over it. Search any place, pick a layer. Free, no account, works on
 your phone.
 
 **Open it:** https://yourplace3d.github.io/3dcitydata/
@@ -19,9 +19,14 @@ your phone.
 - **Noise:** road traffic noise in five purples from 55 to 75+ dB, with the share of the square at each
   level and the level at the pin: Hamburg's and Berlin's 2022 maps by themselves, anywhere else your
   city's noise map as a file (Shapefile, GeoJSON or CSV).
-- **Air:** fine dust (PM2.5) right now from Sensor.Community's citizen sensors, anywhere people run them;
-  in Berlin also NO₂ per street, the city's model for 2020 and 2025, against the EU limit. Anywhere, a
-  file of readings: an archive's fine dust, or NO₂ per street or at measuring points.
+- **Air:** fine dust (PM2.5) right now from Sensor.Community's citizen sensors, anywhere people run them,
+  as clouds drifting with the wind (the German weather service's open data, via Bright Sky); the nearest
+  sensors outside a square at its edge, and more further out to go to. In Berlin also NO₂ per street, the
+  city's model for 2020 and 2025, against the EU limit. Anywhere, a file of readings: an archive's fine
+  dust, or NO₂ per street or at measuring points.
+- **Flights:** the planes over the square right now, at any airport, at their real height, from the
+  positions they broadcast (adsb.fi, volunteers' receivers); tap one to see what it is. Where no airport
+  is in the square, the nearest ones to go to.
 - **Your route:** a GPX or TCX file of a run, ride or race over any layer, with its climbs, height profile
   and replay.
 
@@ -39,4 +44,5 @@ Reporter; people: GHS-POP R2023A, European Commission, Joint Research Centre (CC
 squares via PDOK (CC BY 4.0), Zensus 2022 (dl-de/by-2-0); noise in Hamburg: Freie und Hansestadt
 Hamburg, Behörde für Umwelt, Klima, Energie und Agrarwirtschaft (dl-de/zero-2-0); noise and NO₂ in
 Berlin: Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt Berlin, Umweltatlas
-(dl-de/zero-2-0); fine dust: Sensor.Community (ODbL 1.0).
+(dl-de/zero-2-0); fine dust: Sensor.Community (ODbL 1.0); wind and humidity: Deutscher Wetterdienst, via
+Bright Sky; flights: adsb.fi; airports: OurAirports (public domain).
