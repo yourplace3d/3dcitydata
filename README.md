@@ -25,7 +25,8 @@ your phone.
   city's model for 2020 and 2025, against the EU limit. Anywhere, a file of readings: an archive's fine
   dust, or NO₂ per street or at measuring points.
 - **Flights:** the planes over the square right now, at any airport, at their real height, from the
-  positions they broadcast (adsb.fi, volunteers' receivers); tap one to see what it is. Where no airport
+  positions they broadcast (adsb.fi, volunteers' receivers); tap one, or one in the panel's list, for its
+  airline, type and route. Where no airport
   is in the square, the nearest ones to go to. Type an airport's code (ZRH) in the search box and it opens
   with its planes.
 - **Your route:** a GPX or TCX file of a run, ride or race over any layer, with its climbs, height profile
@@ -46,4 +47,5 @@ squares via PDOK (CC BY 4.0), Zensus 2022 (dl-de/by-2-0); noise in Hamburg: Frei
 Hamburg, Behörde für Umwelt, Klima, Energie und Agrarwirtschaft (dl-de/zero-2-0); noise and NO₂ in
 Berlin: Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt Berlin, Umweltatlas
 (dl-de/zero-2-0); fine dust: Sensor.Community (ODbL 1.0); wind and humidity: Deutscher Wetterdienst, via
-Bright Sky; flights: adsb.fi; airports: OurAirports (public domain).
+Bright Sky; flights: adsb.fi; airports: OurAirports (public domain); routes and
+airlines: Virtual Radar Server's standing data (CC0).
