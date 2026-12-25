@@ -26,7 +26,8 @@ your phone.
   dust, or NO₂ per street or at measuring points.
 - **Flights:** the planes over the square right now, at any airport, at their real height, from the
   positions they broadcast (adsb.fi, volunteers' receivers); tap one to see what it is. Where no airport
-  is in the square, the nearest ones to go to.
+  is in the square, the nearest ones to go to. Type an airport's code (ZRH) in the search box and it opens
+  with its planes.
 - **Your route:** a GPX or TCX file of a run, ride or race over any layer, with its climbs, height profile
   and replay.
 
